@@ -2,6 +2,7 @@ import { Routes, Route } from "react-router-dom";
 
 import Navbar from "./Components/Navbar";
 import Home from "./pages/Home";
+import CategoryMeals from "./pages/CategoryMeals";
 
 function App() {
   return (
